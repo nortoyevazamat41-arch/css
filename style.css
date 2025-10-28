@@ -1,0 +1,13 @@
+table,tr,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+/* tr{
+    border: 1px solid red;
+} */
+
+/* td{
+
+    width: 100px;
+    height: 100px;
+} */
